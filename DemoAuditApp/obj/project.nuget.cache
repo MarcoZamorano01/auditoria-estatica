@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "0305LK+6YbM=",
+  "success": true,
+  "projectFilePath": "C:\\Universidad\\Auditoria de Sistemas\\auditoria-estatica\\DemoAuditApp\\DemoAuditApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.codeanalysis.netanalyzers\\10.0.301\\microsoft.codeanalysis.netanalyzers.10.0.301.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,14 @@
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\bin\Debug\net10.0\DemoAuditApp.exe
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\bin\Debug\net10.0\DemoAuditApp.deps.json
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\bin\Debug\net10.0\DemoAuditApp.runtimeconfig.json
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\bin\Debug\net10.0\DemoAuditApp.dll
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\bin\Debug\net10.0\DemoAuditApp.pdb
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\obj\Debug\net10.0\DemoAuditApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\obj\Debug\net10.0\DemoAuditApp.AssemblyInfoInputs.cache
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\obj\Debug\net10.0\DemoAuditApp.AssemblyInfo.cs
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\obj\Debug\net10.0\DemoAuditApp.csproj.CoreCompileInputs.cache
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\obj\Debug\net10.0\DemoAuditApp.dll
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\obj\Debug\net10.0\refint\DemoAuditApp.dll
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\obj\Debug\net10.0\DemoAuditApp.pdb
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\obj\Debug\net10.0\DemoAuditApp.genruntimeconfig.cache
+C:\Universidad\Auditoria de Sistemas\auditoria-estatica\DemoAuditApp\obj\Debug\net10.0\ref\DemoAuditApp.dll
